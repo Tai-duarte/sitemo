@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Uma declaração para você</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <main class="site-container">
+
+        <!-- TELA 1: ABERTURA -->
+
+        <section id="tela-inicial" class="tela ativa">
+
+            <h1 class="titulo-principal">Uma carta para você</h1>
+
+            <div class="painel painel-inicial">
+
+                <p class="frase-inicial">
+                    Algumas palavras merecem ser guardadas...
+                </p>
+
+                <button class="envelope" id="abrir-envelope"
+                    aria-label="Abrir a carta">
+                    <span>✉</span>
+                    <span class="selo">♥</span>
+                </button>
+
+                <p class="instrucao">Toque para abrir</p>
+
+                <span class="decoracao decoracao-1">♡</span>
+                <span class="decoracao decoracao-2">✿</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- TELA 2: MENU -->
+
+        <section id="tela-menu" class="tela">
+
+            <div class="painel painel-menu">
+
+                <h2 class="titulo-menu">For you</h2>
+
+                <p class="subtitulo">
+                    Um pequeno universo feito especialmente para você.
+                </p>
+
+                <div class="opcoes">
+
+                    <button class="opcao" data-destino="tela-carta">
+
+                        <span class="icone-opcao">✉</span>
+
+                        <span class="nome-opcao">Letter</span>
+
+                    </button>
+
+                    <button class="opcao" data-destino="tela-flores">
+
+                        <span class="icone-opcao">💐</span>
+
+                        <span class="nome-opcao">Flowers</span>
+
+                    </button>
+
+                    <button class="opcao" data-destino="tela-musica">
+
+                        <span class="icone-opcao">♫</span>
+
+                        <span class="nome-opcao">A song for you</span>
+
+                    </button>
+
+                </div>
+
+                <p class="rodape-menu">
+                    Feito com carinho ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TELA 3: CARTA -->
+
+        <section id="tela-carta" class="tela">
+
+            <div class="painel painel-conteudo">
+
+                <h2 class="titulo-conteudo">My Dear...</h2>
+
+                <div class="carta-layout">
+
+                    <article class="papel-carta">
+
+                        <div class="texto-carta">
+
+                            <h3>Querida pessoa,</h3>
+
+                            <p>
+                                Existem sentimentos que são difíceis de
+                                transformar em palavras, mas hoje eu
+                                gostaria de tentar.
+                            </p>
+
+                            <p>
+                                Às vezes, são os pequenos detalhes que
+                                tornam os momentos especiais. Uma conversa,
+                                um sorriso, uma lembrança inesperada...
+                                são essas pequenas coisas que fazem tudo
+                                valer a pena.
+                            </p>
+
+                            <p>
+                                Quero que saiba que você é alguém muito
+                                especial e que merece receber todo o carinho
+                                que existe neste mundo.
+                            </p>
+
+                            <p>
+                                Que nunca faltem motivos para sorrir,
+                                sonhos para realizar e pessoas que façam
+                                seus dias mais bonitos.
+                            </p>
+
+                            <p class="assinatura">
+                                Com carinho, para você. ♡
+                            </p>
+
+                        </div>
+
+                        <span class="flor-papel">✿</span>
+
+                    </article>
+
+                    <div class="decoracao-carta">
+
+                        <span>♡</span>
+                        <span>🌷</span>
+                        <span>♡</span>
+
+                    </div>
+
+                </div>
+
+                <button class="botao-voltar" data-destino="tela-menu">
+                    Voltar
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TELA 4: FLORES -->
+
+        <section id="tela-flores" class="tela">
+
+            <div class="painel painel-conteudo">
+
+                <h2 class="titulo-conteudo">A little flower for you</h2>
+
+                <div class="conteudo-flores">
+
+                    <div class="buque">💐</div>
+
+                    <h3>Um carinho em forma de flores</h3>
+
+                    <p>
+                        Se eu pudesse transformar meus sentimentos
+                        em flores, você receberia um jardim inteiro.
+                    </p>
+
+                    <p>
+                        Que a beleza das coisas simples esteja sempre
+                        presente em seus dias.
+                    </p>
+
+                    <div class="flores-decorativas">
+                        ✿ ❀ ✿ ❀ ✿
+                    </div>
+
+                </div>
+
+                <button class="botao-voltar" data-destino="tela-menu">
+                    Voltar
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TELA 5: MÚSICA -->
+
+        <section id="tela-musica" class="tela">
+
+            <div class="painel painel-conteudo">
+
+                <h2 class="titulo-conteudo">A song for you</h2>
+
+                <div class="conteudo-musica">
+
+                    <div class="disco">
+                        <span>♫</span>
+                    </div>
+
+                    <h3>Uma música especial</h3>
+
+                    <p>
+                        Algumas músicas conseguem dizer aquilo
+                        que às vezes não conseguimos expressar.
+                    </p>
+
+                    
+                    <iframe
+                    data-testid="embed-iframe"
+                    style="border-radius:12px"
+                    src="https://open.spotify.com/embed/track/1HCdems7PQZRj42QDWLA0A?utm_source=generator&si=621bf50aaced4cb8"
+                    width="100%"
+                    height="152"
+                    frameBorder="0"
+                    allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy">
+                    </iframe>
+
+
+                    <p class="legenda-musica">
+                        Uma melodia, uma lembrança e um sentimento. ♡
+                    </p>
+
+                </div>
+
+                <button class="botao-voltar" data-destino="tela-menu">
+                    Voltar
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
